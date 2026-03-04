@@ -1,0 +1,4 @@
+git config global username "Sushanth"
+git config global sushanthsu14@gmail.com""
+git init
+git config list
